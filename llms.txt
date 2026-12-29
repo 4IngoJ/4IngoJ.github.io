@@ -10,7 +10,7 @@
 
 ## Free and open source
 
-- [Halfpress](https://didact.digital/halfpress/): a Mac app for the Sony A6000 (ILCE-6000). It keeps the live picture on over HDMI and controls the camera over USB, for use as a webcam. MIT License, no price, voluntary tips. macOS 15 or later, Apple silicon. [Source](https://github.com/4IngoJ/a6000-hdmi-liveview)
+- [Halfpress](https://didact.digital/halfpress/): a Mac app for the Sony A6000 (ILCE-6000). With HDMI plugged in, an A6000 can start with an old photo from the memory card. Halfpress makes it start with the live picture and controls the camera over USB, for use as a webcam. MIT License, no price, voluntary tips. macOS 15 or later, Apple silicon. [Source](https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview)
 
 ## Privacy
 

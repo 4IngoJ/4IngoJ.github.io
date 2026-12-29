@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halfpress: use a Sony A6000 as a webcam on your Mac</title>
-<meta name="description" content="Free, open source Mac app for the Sony A6000. Keeps the live picture on over HDMI and controls shutter, aperture, ISO and focus over USB.">
+<title>Use a Sony A6000 as a webcam on your Mac | Halfpress</title>
+<meta name="description" content="Does your Sony A6000 start with an old photo in the call? Halfpress makes it start live and lets you control the camera from your Mac. Free app.">
 <link rel="canonical" href="https://didact.digital/halfpress/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://didact.digital/halfpress/">
-<meta property="og:title" content="Halfpress: use a Sony A6000 as a webcam on your Mac">
-<meta property="og:description" content="Free, open source Mac app for the Sony A6000. Keeps the live picture on over HDMI and controls shutter, aperture, ISO and focus over USB.">
+<meta property="og:title" content="Use a Sony A6000 as a webcam on your Mac | Halfpress">
+<meta property="og:description" content="Does your Sony A6000 start with an old photo in the call? Halfpress makes it start live and lets you control the camera from your Mac. Free app.">
 <meta property="og:image" content="https://didact.digital/halfpress/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,6 +42,9 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 .hero{padding-bottom:0!important}
 .screen{border-radius:20px;box-shadow:0 0 0 1px var(--line),0 32px 64px -24px rgba(0,0,0,.35);background:#000;width:100%}
 .hero .screen{margin-top:56px}
+.why{display:grid;grid-template-columns:5fr 6fr;gap:24px 72px}.why h2{font-size:36px;line-height:40px;letter-spacing:-.04em}
+@media (min-width:768px){.why h2{font-size:48px;line-height:1}}
+.why p{font-size:19px;line-height:30px;color:var(--muted)}.why p + p{margin-top:16px}.why .by{color:var(--ink)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
 .pair img{width:100%;border-radius:16px;background:#000}
 .pair figcaption{margin-top:12px;color:var(--muted)}.pair figcaption b{color:var(--ink);font-weight:600}
@@ -66,49 +69,61 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 #free p a{color:var(--ink);text-underline-offset:4px}
 .fine{width:100%;color:var(--muted);font-size:13px;line-height:20px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:80px;z-index:99;background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:12px}
-@media (max-width:860px){.does,.does.flip{grid-template-columns:1fr}.does.flip .screen{order:0}.does + .does{margin-top:72px}.hero .screen{border-radius:12px}}
+@media (max-width:860px){.why{grid-template-columns:1fr}.does,.does.flip{grid-template-columns:1fr}.does.flip .screen{order:0}.does + .does{margin-top:72px}.hero .screen{border-radius:12px}}
 @media (max-width:600px){.pair{grid-template-columns:1fr}section{padding:72px 0}.stats{gap:0 24px}.stats b{font-size:22px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Halfpress","applicationCategory":"MultimediaApplication","operatingSystem":"macOS 15 or later, Apple silicon","url":"https://didact.digital/halfpress/","downloadUrl":"https://github.com/4IngoJ/a6000-hdmi-liveview/releases","license":"https://opensource.org/license/mit","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Halfpress","description":"Does your Sony A6000 start with an old photo in the call? Halfpress makes it start live and lets you control the camera from your Mac. Free app.","softwareVersion":"2.6","author":{"@type":"Person","name":"Ingo Jurz","url":"https://didact.digital/"},"applicationCategory":"MultimediaApplication","operatingSystem":"macOS 15 or later, Apple silicon","url":"https://didact.digital/halfpress/","downloadUrl":"https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/releases","license":"https://opensource.org/license/mit","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my Sony A6000 show an old photo over HDMI?","acceptedAnswer":{"@type":"Answer","text":"With the original firmware, the A6000 can open playback when it finds an HDMI device such as a capture card. The call then sees the last photo, or the message \"No memory card\". Press the shutter button halfway and the live picture comes back, until the next time. Halfpress can change this in the camera for good."}},{"@type":"Question","name":"Can I use the A6000 as a webcam without a capture card, just by USB?","acceptedAnswer":{"@type":"Answer","text":"Not with Halfpress. The picture comes over HDMI, so you need a capture card. USB carries the controls and your photos. Sony’s Imaging Edge Webcam does not support the A6000 either."}},{"@type":"Question","name":"Which camera settings do I need for a webcam?","acceptedAnswer":{"@type":"Answer","text":"Two, both in the camera menu under Setup. USB Connection: PC Remote lets Halfpress control the camera. HDMI Info. Display: Off keeps the symbols out of the picture. Exposure, white balance and focus you set from the Mac."}},{"@type":"Question","name":"Is there a way without changing the firmware?","acceptedAnswer":{"@type":"Answer","text":"Yes. Press the shutter button halfway each time you switch the camera on. SuperOpenMemories, another open source project, fixes it with an app on the camera and never writes to the firmware. The controls in Halfpress work either way."}},{"@type":"Question","name":"Does it work with the A5100, A6300 or A6400?","acceptedAnswer":{"@type":"Answer","text":"No. The firmware change and the remote control are made for the A6000 (ILCE-6000) only."}},{"@type":"Question","name":"Is there a Windows or Linux version?","acceptedAnswer":{"@type":"Answer","text":"No app. The command line tools may run on Linux, but nobody has tested that. Windows is not supported."}},{"@type":"Question","name":"Does Halfpress send anything to the internet?","acceptedAnswer":{"@type":"Answer","text":"Only a question: once a day it asks GitHub if there is a new version. You can turn that off in Settings. There is no account and no tracking."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav><div class="wrap"><div class="nav-left"><a class="didact-mark" href="/" aria-label="didact.digital home"><img class="wm-ink" src="/assets/didact-wordmark-ink.svg" alt="didact.digital" width="113" height="20"><img class="wm-paper" src="/assets/didact-wordmark-paper.svg" alt="didact.digital" width="113" height="20"></a><span class="sep" aria-hidden="true">/</span><a class="wordmark" href="/halfpress/"><img src="/halfpress/assets/icon-192.png" alt="" width="24" height="24">Halfpress</a></div>
-<div class="nav-links"><a href="#app">The app</a><a href="#risk">Risks</a><a href="#start">Set up</a><a href="#faq">FAQ</a><button class="theme-btn" type="button" aria-label="Dark mode" aria-pressed="false">
+<div class="nav-links"><a href="#why">Why</a><a href="#app">The app</a><a href="#risk">Risks</a><a href="#start">Set up</a><a href="#faq">FAQ</a><button class="theme-btn" type="button" aria-label="Dark mode" aria-pressed="false">
           <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.6 6.6 0 0 0 10.6 10.6Z"/></svg>
-        </button><a class="nav-cta" data-dmg data-goatcounter-click="dl-halfpress-nav" href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases/download/v2.2/Halfpress-2.2.dmg">Download</a></div></div></nav>
+        </button><a class="nav-cta" data-dmg data-goatcounter-click="dl-halfpress-nav" href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/releases/download/v2.6/Halfpress-2.6.dmg">Download</a></div></div></nav>
 <main id="main" style="display:block">
 <header class="hero"><div class="wrap hero-body">
   <img class="icon" src="/halfpress/assets/icon-192.png" alt="" width="96" height="96">
-  <h1>Your Sony A6000 is a webcam now</h1>
-  <p class="sub">Plug HDMI into an A6000 and it shows your last photo. Halfpress keeps the live picture on and puts shutter, aperture, ISO and focus on your Mac.</p>
-  <div class="cta-row"><a class="btn btn-primary" data-dmg data-goatcounter-click="dl-halfpress-hero" href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases/download/v2.2/Halfpress-2.2.dmg">Download for Mac</a><a class="btn btn-secondary" data-goatcounter-click="github-halfpress-hero" href="https://github.com/4IngoJ/a6000-hdmi-liveview">View on GitHub</a></div>
-  <p class="price-note">Free and open source. Needs Apple silicon and macOS 15 or newer.</p>
+  <h1>Your Sony A6000 as a webcam, live when you switch it on</h1>
+  <p class="sub">With HDMI plugged in, an A6000 can greet the meeting with an old photo. Halfpress makes it start with you, and you control the camera from your Mac.</p>
+  <div class="cta-row"><a class="btn btn-primary" data-dmg data-goatcounter-click="dl-halfpress-hero" href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/releases/download/v2.6/Halfpress-2.6.dmg">Download free for Mac</a><a class="btn btn-secondary" data-goatcounter-click="github-halfpress-hero" href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview">View on GitHub</a></div>
+  <p class="price-note">Open source. Needs an HDMI capture card, Apple silicon and macOS 15 or newer.</p>
   <ul class="stats" id="stats" aria-label="Live numbers from GitHub" hidden>
-    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases"><b data-stat="download"></b><span></span></a></li>
-    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/stargazers"><b data-stat="star"></b><span></span></a></li>
-    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/forks"><b data-stat="fork"></b><span></span></a></li>
+    <li><a href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/releases"><b data-stat="download"></b><span></span></a></li>
+    <li><a href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/stargazers"><b data-stat="star"></b><span></span></a></li>
+    <li><a href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/forks"><b data-stat="fork"></b><span></span></a></li>
   </ul>
   <img class="screen" src="/halfpress/assets/live.webp" srcset="/halfpress/assets/live-960.webp 960w, /halfpress/assets/live.webp 1920w" sizes="(max-width:1200px) 94vw, 1152px" width="1920" height="1080" fetchpriority="high" alt="The Halfpress window: the live picture shows a man at his desk who smiles into the camera, with the controls below and view tools on the right">
 </div></header>
 
+<section id="why"><div class="wrap why">
+  <h2>I joined the meeting. My camera showed an old photo.</h2>
+  <div>
+    <p>My Sony A6000 is my webcam. An HDMI cable runs from it to a capture card, which is plugged into my Mac. The picture is great, but every time I switched the camera on, it opened playback first.</p>
+    <p>So I pressed the shutter button halfway, and the live picture came. When I forgot to do that before a meeting, everyone looked at some old photo I had taken.</p>
+    <p>That half press gave the app its name, and I wanted to get rid of it. First I changed the camera so that it starts with the live picture. Then I built Halfpress around it, to control the rest from the Mac too.</p>
+    <p>The A6000 is still an excellent camera. If you like yours as much as I like mine, this is for you.</p>
+    <p class="by">Ingo, who made Halfpress</p>
+  </div>
+</div></section>
+
 <section id="fix"><div class="wrap">
-  <div class="section-head"><h2>What HDMI shows, before and after</h2><p>The camera opens playback as soon as it finds an HDMI device. Halfpress changes two bytes in its firmware, once, and the live picture stays.</p></div>
+  <div class="section-head"><h2>No more half press before the call</h2><p>With an HDMI device connected, the camera can open playback first. Halfpress changes two bytes in its firmware, once. After that it starts with the live picture, and the cable can stay in.</p></div>
   <div class="pair">
-    <figure><img src="/halfpress/assets/before.webp" width="1200" height="675" loading="lazy" alt="Playback on the camera screen: an old photo of a mountain lake in autumn"><figcaption><b>Before.</b> Playback: an old photo from the memory card, no matter where the camera points.</figcaption></figure>
-    <figure><img src="/halfpress/assets/after.webp" width="1200" height="675" loading="lazy" alt="Shooting screen of the camera: a man sits in front of it, with the exposure settings around the edge"><figcaption><b>After.</b> The live picture: what the camera sees right now.</figcaption></figure>
+    <figure><img src="/halfpress/assets/before.webp" width="1200" height="675" loading="lazy" alt="Playback on the camera screen: an old photo of a mountain lake in autumn"><figcaption><b>Before.</b> An old photo from the memory card, until you press the shutter halfway.</figcaption></figure>
+    <figure><img src="/halfpress/assets/after.webp" width="1200" height="675" loading="lazy" alt="Shooting screen of the camera: a man sits in front of it, with the exposure settings around the edge"><figcaption><b>After.</b> You, as soon as the camera is on.</figcaption></figure>
   </div>
   <p class="after-note">This is an illustration: the symbols come from an emulator of the camera software, the photos were added. If your A6000 already shows the live picture over HDMI, leave the firmware alone. The app works without the change.</p>
 </div></section>
 
 <section id="app"><div class="wrap">
-  <div class="section-head"><h2>The camera stays put, you do the rest from the Mac</h2></div>
-  <div class="does"><div><h3>Turn a dial on screen, the real camera follows</h3><p>Set exposure, white balance and focus over USB while HDMI carries the picture. Save all of it as a look: one for daylight, one for the evening.</p><p>Pick your capture card in Zoom, Teams or OBS as usual. They get the clean picture.</p></div>
+  <div class="section-head"><h2>Leave the camera where it is</h2><p>On an arm or behind the monitor, its buttons are hard to reach. The ones you need for a call are now on your Mac.</p></div>
+  <div class="does"><div><h3>Too dark? Change it while you talk</h3><p>Turn the dial on screen and the real camera follows: shutter, aperture, ISO, white balance and focus. Save all of it as a look, one for daylight and one for the evening.</p><p>Pick your capture card in Zoom, Teams or OBS as usual. They get the clean picture.</p></div>
     <img class="screen" src="/halfpress/assets/dock.webp" width="1400" height="788" loading="lazy" alt="Close view of the controls below the live picture of the man: exposure values, shutter button and the aperture dial at f/5"></div>
-  <div class="does flip"><div><h3>Photos land on the Mac, ready to edit</h3><p>Take a photo with the space bar and it arrives in full resolution, RAW included. Add a LUT, a frame or text, crop it for social media, and save the lot as a style.</p><p>Your original file is never changed.</p></div>
+  <div class="does flip"><div><h3>It still takes photos, now straight to your Mac</h3><p>Press the space bar and the photo arrives in full resolution, RAW included. Add a LUT, a frame or text, crop it for social media, and save the lot as a style.</p><p>Your original file is never changed.</p></div>
     <img class="screen" src="/halfpress/assets/editor.webp" width="1920" height="1080" loading="lazy" alt="The photo editor with an upright portrait of the man in a white frame and style tiles on the right"></div>
-  <div class="does"><div><h3>Read your script and look into the lens</h3><p>The prompter scrolls your text on a second screen or on an Android tablet under a teleprompter glass, alone or over the camera picture.</p></div>
+  <div class="does"><div><h3>Read your notes and look into the lens</h3><p>The prompter scrolls your text on a second screen or on an Android tablet under a teleprompter glass, alone or over the camera picture.</p></div>
     <img class="screen" src="/halfpress/assets/prompter.webp" width="1920" height="1080" loading="lazy" alt="The prompter page with a script, speed and text size, and switches for the tablet"></div>
 </div></section>
 
@@ -123,42 +138,49 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 </div></section>
 
 <section id="start"><div class="wrap">
-  <div class="section-head"><h2>Set up your A6000 with Halfpress</h2></div>
+  <div class="section-head"><h2>Set up your Sony A6000 as a webcam</h2></div>
   <p class="needs">You need the camera, an HDMI capture card, a micro HDMI cable and a micro USB cable. The lamp and the teleprompter in the picture are optional.</p>
   <img class="screen desk" src="/halfpress/assets/setup.webp" srcset="/halfpress/assets/setup-900.webp 900w, /halfpress/assets/setup.webp 1800w" sizes="(max-width:1200px) 94vw, 1152px" width="1800" height="1005" loading="lazy" alt="A tidy desk: an A6000 on a pole with a lamp above it and a teleprompter in front of the lens, a capture card and a monitor beside it">
   <ol class="go">
     <li><b>Install the app.</b> Open the disk image and drag Halfpress into Applications. Apple has checked it, so it opens without a detour.</li>
-    <li><b>Look at the HDMI picture.</b> If it shows old photos, click Fix my camera and follow the list. If not, skip this.</li>
+    <li><b>Switch the camera on with HDMI plugged in.</b> If it starts with an old photo, click Fix my camera and follow the list. If not, skip this.</li>
     <li><b>Set USB Connection to PC Remote.</b> It is in the camera menu under Setup. Then plug in both cables.</li>
-    <li><b>Choose the capture card in your video app.</b> Change the picture from Halfpress while the call is running.</li>
+    <li><b>Join your next call.</b> Choose the capture card as the camera in Zoom, Teams or OBS, and change the picture from Halfpress.</li>
   </ol>
 </div></section>
 
 <section id="free" class="band"><div class="wrap">
   <div class="section-head"><h2>Free to use, and yours to change</h2></div>
   <p>If you want to, you can buy me a coffee. Nothing in the app is locked if you don't.</p>
-  <div class="cta-row"><a class="btn btn-primary" data-goatcounter-click="coffee-halfpress" href="https://buymeacoffee.com/ingoj">Buy me a coffee</a><a class="btn btn-secondary" data-goatcounter-click="fork-halfpress" href="https://github.com/4IngoJ/a6000-hdmi-liveview/fork">Fork it on GitHub</a></div>
+  <div class="cta-row"><a class="btn btn-primary" data-goatcounter-click="coffee-halfpress" href="https://buymeacoffee.com/ingoj">Buy me a coffee</a><a class="btn btn-secondary" data-goatcounter-click="fork-halfpress" href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/fork">Fork it on GitHub</a></div>
   <p>The code is under the MIT License. Copy it, change it, publish your own version. Keep the license text, that is all it asks.</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
   <div class="section-head"><h2>Questions about the A6000 and Halfpress</h2></div>
   <div class="faq-list">
+    <details class="faq-item"><summary>Why does my Sony A6000 show an old photo over HDMI?</summary><p>With the original firmware, the A6000 can open playback when it finds an HDMI device such as a capture card. The call then sees the last photo, or the message "No memory card". Press the shutter button halfway and the live picture comes back, until the next time. Halfpress can change this in the camera for good.</p></details>
+    <details class="faq-item"><summary>Can I use the A6000 as a webcam without a capture card, just by USB?</summary><p>Not with Halfpress. The picture comes over HDMI, so you need a capture card. USB carries the controls and your photos. Sony’s Imaging Edge Webcam does not support the A6000 either.</p></details>
+    <details class="faq-item"><summary>Which camera settings do I need for a webcam?</summary><p>Two, both in the camera menu under Setup. USB Connection: PC Remote lets Halfpress control the camera. HDMI Info. Display: Off keeps the symbols out of the picture. Exposure, white balance and focus you set from the Mac.</p></details>
+    <details class="faq-item"><summary>Is there a way without changing the firmware?</summary><p>Yes. Press the shutter button halfway each time you switch the camera on. <a href="https://github.com/RegenJacob/SuperOpenMemories">SuperOpenMemories</a>, another open source project, fixes it with an app on the camera and never writes to the firmware. The controls in Halfpress work either way.</p></details>
     <details class="faq-item"><summary>Does it work with the A5100, A6300 or A6400?</summary><p>No. The firmware change and the remote control are made for the A6000 (ILCE-6000) only.</p></details>
-    <details class="faq-item"><summary>Do I need a capture card?</summary><p>For the picture, yes. Halfpress does not read a live picture over USB. Without a card you can still change settings and take photos.</p></details>
-    <details class="faq-item"><summary>Is there a way without changing the firmware?</summary><p>Yes. Pressing the playback button on the camera after plugging in HDMI can bring the live picture back, each time. <a href="https://github.com/RegenJacob/SuperOpenMemories">SuperOpenMemories</a>, another open source project, fixes it with an app on the camera and never writes to the firmware.</p></details>
     <details class="faq-item"><summary>Is there a Windows or Linux version?</summary><p>No app. The command line tools may run on Linux, but nobody has tested that. Windows is not supported.</p></details>
     <details class="faq-item"><summary>Does Halfpress send anything to the internet?</summary><p>Only a question: once a day it asks GitHub if there is a new version. You can turn that off in Settings. There is no account and no tracking.</p></details>
   </div>
 </div></section>
+
+<section id="cta-final"><div class="wrap">
+  <div class="section-head"><h2>Your A6000 is still a great camera. Let the call see it.</h2></div>
+  <div class="cta-row"><a class="btn btn-primary" data-dmg data-goatcounter-click="dl-halfpress-end" href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview/releases/download/v2.6/Halfpress-2.6.dmg">Download free for Mac</a></div>
+</div></section>
 </main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/halfpress/assets/icon-192.png" width="20" height="20" alt=""> Halfpress by didact.digital</div>
-<div class="foot-links"><a href="https://github.com/4IngoJ/a6000-hdmi-liveview">Source code</a><a href="https://buymeacoffee.com/ingoj" data-goatcounter-click="coffee-halfpress-footer">Buy me a coffee</a><a href="/">All apps</a><a href="/halfpress/privacy.html">Privacy</a><a href="/impressum.html">Legal notice</a></div>
+<div class="foot-links"><a href="https://github.com/4IngoJ/Halfpress-a6000-hdmi-liveview">Source code</a><a href="https://buymeacoffee.com/ingoj" data-goatcounter-click="coffee-halfpress-footer">Buy me a coffee</a><a href="/">All apps</a><a href="/halfpress/privacy.html">Privacy</a><a href="/impressum.html">Legal notice</a></div>
 <p class="fine">Halfpress is not affiliated with Sony. Sony is a trademark of its owner. The screens show the real app with a simulated camera. The man and the lake were made with AI. The picture of the desk was made with AI from a photo of a real setup.</p></div></footer>
 <script>
 // Live numbers from GitHub. If they cannot be loaded, the row stays hidden and the download links keep working.
 (async function () {
-  var api = 'https://api.github.com/repos/4IngoJ/a6000-hdmi-liveview';
+  var api = 'https://api.github.com/repos/4IngoJ/Halfpress-a6000-hdmi-liveview';
   var get = function (url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
   try {
     // ponytail: counts the newest 100 releases, read further pages if there are ever more
@@ -169,6 +191,7 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
       var name = b.dataset.stat, n = count[name];
       b.textContent = n.toLocaleString('en');
       b.nextElementSibling.textContent = name + (n === 1 ? '' : 's');
+      b.closest('li').hidden = !n;      // a zero tells a visitor nothing, it shows up with the first one
     });
     document.getElementById('stats').hidden = false;
     // newest release first, so the buttons follow it without a change to this page
