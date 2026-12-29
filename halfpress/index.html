@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfpress: use a Sony A6000 as a webcam on your Mac</title>
+<meta name="description" content="Free, open source Mac app for the Sony A6000. Keeps the live picture on over HDMI and controls shutter, aperture, ISO and focus over USB.">
+<link rel="canonical" href="https://didact.digital/halfpress/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://didact.digital/halfpress/">
+<meta property="og:title" content="Halfpress: use a Sony A6000 as a webcam on your Mac">
+<meta property="og:description" content="Free, open source Mac app for the Sony A6000. Keeps the live picture on over HDMI and controls shutter, aperture, ISO and focus over USB.">
+<meta property="og:image" content="https://didact.digital/halfpress/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Halfpress on a Mac, showing the live picture of a Sony A6000 and the aperture dial">
+<meta property="og:site_name" content="Halfpress">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/halfpress/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/halfpress/assets/icon-192.png">
+<link rel="preload" href="/assets/fonts/onest-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#FAF9F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem('didact-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>*{margin:0;padding:0;box-sizing:border-box}.wrap{margin:0 auto}</style>
+<link rel="stylesheet" href="/assets/app-theme.css">
+<script src="/assets/app-theme.js" defer></script>
+<style>
+/* Halfpress page: the didact page language, with the app's own screens doing the talking */
+img{display:block;max-width:100%;height:auto}
+.btn,nav a{text-decoration:none}
+.hero img.icon{border-radius:0;box-shadow:none;width:112px;height:112px;margin-bottom:24px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.25))}
+main ~ footer .wrap{max-width:1200px;justify-content:space-between}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px}.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-weight:400;color:var(--muted);transition:transform .25s ease}.faq-item[open] summary::after{transform:rotate(45deg)}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 40px;margin-top:32px;list-style:none}
+.stats[hidden]{display:none}
+.stats a{display:flex;align-items:baseline;gap:8px;min-height:44px;padding:8px 0;color:var(--muted);text-decoration:none;font-size:16px}
+.stats a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.stats b{color:var(--ink);font-size:28px;line-height:28px;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.hero{padding-bottom:0!important}
+.screen{border-radius:20px;box-shadow:0 0 0 1px var(--line),0 32px 64px -24px rgba(0,0,0,.35);background:#000;width:100%}
+.hero .screen{margin-top:56px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+.pair img{width:100%;border-radius:16px;background:#000}
+.pair figcaption{margin-top:12px;color:var(--muted)}.pair figcaption b{color:var(--ink);font-weight:600}
+.after-note{max-width:680px;margin:32px auto 0;text-align:center;color:var(--muted)}
+.after-note a,.prose a,.faq-item a{color:inherit;text-underline-offset:4px}
+.does{display:grid;grid-template-columns:5fr 7fr;gap:32px 64px;align-items:center}
+.does + .does{margin-top:112px}
+.does.flip{grid-template-columns:7fr 5fr}.does.flip .screen{order:-1}
+.does h3{font-size:30px;line-height:36px;letter-spacing:-.03em;margin-bottom:12px}
+.does p{color:var(--muted);font-size:18px;line-height:28px}.does p + p{margin-top:12px}
+.prose{max-width:760px;margin:0 auto}
+.risks{list-style:none;border-top:1px solid #333}
+.risks li{padding:20px 0;border-bottom:1px solid #333;color:#A1A09B;font-size:18px;line-height:28px}.risks b{color:#F5F5F2;font-weight:600}
+.go{counter-reset:s;list-style:none;max-width:760px;margin:0 auto}
+.go li{counter-increment:s;position:relative;padding:0 0 28px 56px;font-size:18px;line-height:28px;color:var(--muted)}
+.go li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font-size:15px;font-weight:600}
+.go b{display:block;color:var(--ink);font-weight:600}
+.needs{max-width:760px;margin:0 auto 48px;color:var(--muted);font-size:18px;line-height:28px;text-align:center}
+#free{text-align:center}#free p{max-width:600px;margin:0 auto;color:var(--muted);font-size:18px;line-height:28px}
+#free .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:32px 0}
+#free p a{color:var(--ink);text-underline-offset:4px}
+.fine{width:100%;color:var(--muted);font-size:13px;line-height:20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:80px;z-index:99;background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:12px}
+@media (max-width:860px){.does,.does.flip{grid-template-columns:1fr}.does.flip .screen{order:0}.does + .does{margin-top:72px}.hero .screen{border-radius:12px}}
+@media (max-width:600px){.pair{grid-template-columns:1fr}section{padding:72px 0}.stats{gap:0 24px}.stats b{font-size:22px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Halfpress","applicationCategory":"MultimediaApplication","operatingSystem":"macOS 15 or later, Apple silicon","url":"https://didact.digital/halfpress/","downloadUrl":"https://github.com/4IngoJ/a6000-hdmi-liveview/releases","license":"https://opensource.org/license/mit","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap"><div class="nav-left"><a class="didact-mark" href="/" aria-label="didact.digital home"><img class="wm-ink" src="/assets/didact-wordmark-ink.svg" alt="didact.digital" width="113" height="20"><img class="wm-paper" src="/assets/didact-wordmark-paper.svg" alt="didact.digital" width="113" height="20"></a><span class="sep" aria-hidden="true">/</span><a class="wordmark" href="/halfpress/"><img src="/halfpress/assets/icon-192.png" alt="" width="24" height="24">Halfpress</a></div>
+<div class="nav-links"><a href="#app">The app</a><a href="#risk">Risks</a><a href="#start">Set up</a><a href="#faq">FAQ</a><button class="theme-btn" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.5 8.5 0 1 1 9.9 3.5a6.6 6.6 0 0 0 10.6 10.6Z"/></svg>
+        </button><a class="nav-cta" data-dmg data-goatcounter-click="dl-halfpress-nav" href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases/download/v2.2/Halfpress-2.2.dmg">Download</a></div></div></nav>
+<main id="main" style="display:block">
+<header class="hero"><div class="wrap hero-body">
+  <img class="icon" src="/halfpress/assets/icon-192.png" alt="" width="96" height="96">
+  <h1>Your Sony A6000 is a webcam now</h1>
+  <p class="sub">Plug HDMI into an A6000 and it shows your last photo. Halfpress keeps the live picture on and puts shutter, aperture, ISO and focus on your Mac.</p>
+  <div class="cta-row"><a class="btn btn-primary" data-dmg data-goatcounter-click="dl-halfpress-hero" href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases/download/v2.2/Halfpress-2.2.dmg">Download for Mac</a><a class="btn btn-secondary" data-goatcounter-click="github-halfpress-hero" href="https://github.com/4IngoJ/a6000-hdmi-liveview">View on GitHub</a></div>
+  <p class="price-note">Free and open source. Needs Apple silicon and macOS 15 or newer.</p>
+  <ul class="stats" id="stats" aria-label="Live numbers from GitHub" hidden>
+    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases"><b data-stat="download"></b><span></span></a></li>
+    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/stargazers"><b data-stat="star"></b><span></span></a></li>
+    <li><a href="https://github.com/4IngoJ/a6000-hdmi-liveview/forks"><b data-stat="fork"></b><span></span></a></li>
+  </ul>
+  <img class="screen" src="/halfpress/assets/dial.webp" srcset="/halfpress/assets/dial-960.webp 960w, /halfpress/assets/dial.webp 1920w" sizes="(max-width:1200px) 94vw, 1152px" width="1920" height="1080" fetchpriority="high" alt="The Halfpress window: the live picture fills it, a dial at the bottom is set to f/5, view tools are on the right">
+</div></header>
+
+<section id="fix"><div class="wrap">
+  <div class="section-head"><h2>What HDMI shows, before and after</h2><p>The camera opens playback as soon as it finds an HDMI device. Halfpress changes two bytes in its firmware, once, and the live picture stays.</p></div>
+  <div class="pair">
+    <figure><img src="/halfpress/assets/before.webp" width="960" height="540" loading="lazy" alt="Camera screen with the German message: no memory card, playback not possible"><figcaption><b>Before.</b> Your last photo, or a message that there is no memory card.</figcaption></figure>
+    <figure><img src="/halfpress/assets/after.webp" width="960" height="540" loading="lazy" alt="Camera screen in shooting mode with exposure settings around the edge"><figcaption><b>After.</b> The shooting screen. The black area is where the live picture goes.</figcaption></figure>
+  </div>
+  <p class="after-note">Both come from an emulator without an image sensor, set to German. If your A6000 already shows the live picture over HDMI, leave the firmware alone. The app works without the change.</p>
+</div></section>
+
+<section id="app"><div class="wrap">
+  <div class="section-head"><h2>The camera stays put, you do the rest from the Mac</h2></div>
+  <div class="does"><div><h3>Turn a dial on screen, the real camera follows</h3><p>Set exposure, white balance and focus over USB while HDMI carries the picture. Save all of it as a look: one for daylight, one for the evening.</p><p>Pick your capture card in Zoom, Teams or OBS as usual. They get the clean picture.</p></div>
+    <img class="screen" src="/halfpress/assets/dock.webp" width="1400" height="788" loading="lazy" alt="Close view of the controls: exposure values, shutter button and the aperture dial at f/5"></div>
+  <div class="does flip"><div><h3>Photos land on the Mac, ready to edit</h3><p>Take a photo with the space bar and it arrives in full resolution, RAW included. Add a LUT, a frame or text, crop it for social media, and save the lot as a style.</p><p>Your original file is never changed.</p></div>
+    <img class="screen" src="/halfpress/assets/editor.webp" width="1920" height="1080" loading="lazy" alt="The photo editor with a white frame around a picture and style tiles on the right"></div>
+  <div class="does"><div><h3>Read your script and look into the lens</h3><p>The prompter scrolls your text on a second screen or on an Android tablet under a teleprompter glass, alone or over the camera picture.</p></div>
+    <img class="screen" src="/halfpress/assets/prompter.webp" width="1920" height="1080" loading="lazy" alt="The prompter page with a script, speed and text size, and switches for the tablet"></div>
+</div></section>
+
+<section id="risk" class="ink"><div class="wrap prose">
+  <div class="section-head"><h2>Read this before you change your camera</h2><p>Changing firmware can break a camera for good. You do it at your own risk.</p></div>
+  <ul class="risks">
+    <li><b>One model, one version.</b> Only the ILCE-6000 with firmware 3.21. On anything else, Halfpress refuses to make the change.</li>
+    <li><b>Tested on one real camera, in the terminal.</b> The button inside the app runs the same tool, but so far only on a simulated camera.</li>
+    <li><b>A backup comes first.</b> Halfpress saves the firmware to your Mac and can bring the original back, as long as the camera still starts and connects by USB.</li>
+    <li><b>The rest leaves the firmware alone.</b> Remote control, editor and prompter never write to it.</li>
+  </ul>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <div class="section-head"><h2>Set up your A6000 with Halfpress</h2></div>
+  <p class="needs">You need the camera, an HDMI capture card, a micro HDMI cable and a micro USB cable.</p>
+  <ol class="go">
+    <li><b>Install the app.</b> Open the disk image and drag Halfpress into Applications. Apple has checked it, so it opens without a detour.</li>
+    <li><b>Look at the HDMI picture.</b> If it shows old photos, click Fix my camera and follow the list. If not, skip this.</li>
+    <li><b>Set USB Connection to PC Remote.</b> It is in the camera menu under Setup. Then plug in both cables.</li>
+    <li><b>Choose the capture card in your video app.</b> Change the picture from Halfpress while the call is running.</li>
+  </ol>
+</div></section>
+
+<section id="free" class="band"><div class="wrap">
+  <div class="section-head"><h2>Free to use, and yours to change</h2></div>
+  <p>If you want to, you can buy me a coffee. Nothing in the app is locked if you don't.</p>
+  <div class="cta-row"><a class="btn btn-primary" data-goatcounter-click="coffee-halfpress" href="https://buymeacoffee.com/ingoj">Buy me a coffee</a><a class="btn btn-secondary" data-goatcounter-click="fork-halfpress" href="https://github.com/4IngoJ/a6000-hdmi-liveview/fork">Fork it on GitHub</a></div>
+  <p>The code is under the MIT License. Copy it, change it, publish your own version. Keep the license text, that is all it asks.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="section-head"><h2>Questions about the A6000 and Halfpress</h2></div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Does it work with the A5100, A6300 or A6400?</summary><p>No. The firmware change and the remote control are made for the A6000 (ILCE-6000) only.</p></details>
+    <details class="faq-item"><summary>Do I need a capture card?</summary><p>For the picture, yes. Halfpress does not read a live picture over USB. Without a card you can still change settings and take photos.</p></details>
+    <details class="faq-item"><summary>Is there a way without changing the firmware?</summary><p>Yes. Pressing the playback button on the camera after plugging in HDMI can bring the live picture back, each time. <a href="https://github.com/RegenJacob/SuperOpenMemories">SuperOpenMemories</a>, another open source project, fixes it with an app on the camera and never writes to the firmware.</p></details>
+    <details class="faq-item"><summary>Is there a Windows or Linux version?</summary><p>No app. The command line tools may run on Linux, but nobody has tested that. Windows is not supported.</p></details>
+    <details class="faq-item"><summary>Does Halfpress send anything to the internet?</summary><p>No. There is no account, no tracking and no update check. New versions appear on <a href="https://github.com/4IngoJ/a6000-hdmi-liveview/releases">GitHub</a>.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="foot-brand"><img src="/halfpress/assets/icon-192.png" width="20" height="20" alt=""> Halfpress by didact.digital</div>
+<div class="foot-links"><a href="https://github.com/4IngoJ/a6000-hdmi-liveview">Source code</a><a href="https://buymeacoffee.com/ingoj" data-goatcounter-click="coffee-halfpress-footer">Buy me a coffee</a><a href="/">All apps</a><a href="/halfpress/privacy.html">Privacy</a><a href="/impressum.html">Legal notice</a></div>
+<p class="fine">Halfpress is not affiliated with Sony. Sony is a trademark of its owner. The screens show the real app with a simulated camera and a sample picture.</p></div></footer>
+<script>
+// Live numbers from GitHub. If they cannot be loaded, the row stays hidden and the download links keep working.
+(async function () {
+  var api = 'https://api.github.com/repos/4IngoJ/a6000-hdmi-liveview';
+  var get = function (url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
+  try {
+    // ponytail: counts the newest 100 releases, read further pages if there are ever more
+    var both = await Promise.all([get(api), get(api + '/releases?per_page=100')]), repo = both[0];
+    var files = both[1].flatMap(function (r) { return r.assets; }).filter(function (a) { return a.name.endsWith('.dmg'); });
+    var count = { download: files.reduce(function (n, a) { return n + a.download_count; }, 0), star: repo.stargazers_count, fork: repo.forks_count };
+    document.querySelectorAll('[data-stat]').forEach(function (b) {
+      var name = b.dataset.stat, n = count[name];
+      b.textContent = n.toLocaleString('en');
+      b.nextElementSibling.textContent = name + (n === 1 ? '' : 's');
+    });
+    document.getElementById('stats').hidden = false;
+    // newest release first, so the buttons follow it without a change to this page
+    if (files[0]) document.querySelectorAll('[data-dmg]').forEach(function (a) { a.href = files[0].browser_download_url; });
+  } catch (e) { console.info('GitHub numbers are not available:', e.message); }
+})();
+</script>
+<script data-goatcounter="https://didact.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

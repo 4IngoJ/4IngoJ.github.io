@@ -8,6 +8,10 @@
 - [TalkRemind](https://didact.digital/talkremind/): a menu bar app that notices a long stretch of typing and nudges you to the dictation app you already own (Wispr Flow, superwhisper, VoiceInk and 14 more). It never reads what you type. €9.99 once, macOS 14 or later.
 - [ToneCue](https://didact.digital/tonecue/): a menu bar app that picks your microphone and speakers by situation (a dock, a calendar meeting, an open app), says why it switched and lets you undo it. €9.99 once, macOS 13 or later, also on Homebrew.
 
+## Free and open source
+
+- [Halfpress](https://didact.digital/halfpress/): a Mac app for the Sony A6000 (ILCE-6000). It keeps the live picture on over HDMI and controls the camera over USB, for use as a webcam. MIT License, no price, voluntary tips. macOS 15 or later, Apple silicon. [Source](https://github.com/4IngoJ/a6000-hdmi-liveview)
+
 ## Privacy
 
 - No analytics and no telemetry in any app. The only network calls are license and update checks, plus a diagnostic report if the user chooses to send one.
