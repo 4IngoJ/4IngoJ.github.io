@@ -59,6 +59,7 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 .go li{counter-increment:s;position:relative;padding:0 0 28px 56px;font-size:18px;line-height:28px;color:var(--muted)}
 .go li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font-size:15px;font-weight:600}
 .go b{display:block;color:var(--ink);font-weight:600}
+.desk{height:auto;margin-bottom:56px}
 .needs{max-width:760px;margin:0 auto 48px;color:var(--muted);font-size:18px;line-height:28px;text-align:center}
 #free{text-align:center}#free p{max-width:600px;margin:0 auto;color:var(--muted);font-size:18px;line-height:28px}
 #free .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:32px 0}
@@ -123,7 +124,8 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 
 <section id="start"><div class="wrap">
   <div class="section-head"><h2>Set up your A6000 with Halfpress</h2></div>
-  <p class="needs">You need the camera, an HDMI capture card, a micro HDMI cable and a micro USB cable.</p>
+  <p class="needs">You need the camera, an HDMI capture card, a micro HDMI cable and a micro USB cable. The lamp and the teleprompter in the picture are optional.</p>
+  <img class="screen desk" src="/halfpress/assets/setup.webp" srcset="/halfpress/assets/setup-900.webp 900w, /halfpress/assets/setup.webp 1800w" sizes="(max-width:1200px) 94vw, 1152px" width="1800" height="1005" loading="lazy" alt="A tidy desk: an A6000 on a pole with a lamp above it and a teleprompter in front of the lens, a capture card and a monitor beside it">
   <ol class="go">
     <li><b>Install the app.</b> Open the disk image and drag Halfpress into Applications. Apple has checked it, so it opens without a detour.</li>
     <li><b>Look at the HDMI picture.</b> If it shows old photos, click Fix my camera and follow the list. If not, skip this.</li>
@@ -152,7 +154,7 @@ main ~ footer .wrap{max-width:1200px;justify-content:space-between}
 </main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/halfpress/assets/icon-192.png" width="20" height="20" alt=""> Halfpress by didact.digital</div>
 <div class="foot-links"><a href="https://github.com/4IngoJ/a6000-hdmi-liveview">Source code</a><a href="https://buymeacoffee.com/ingoj" data-goatcounter-click="coffee-halfpress-footer">Buy me a coffee</a><a href="/">All apps</a><a href="/halfpress/privacy.html">Privacy</a><a href="/impressum.html">Legal notice</a></div>
-<p class="fine">Halfpress is not affiliated with Sony. Sony is a trademark of its owner. The screens show the real app with a simulated camera and a sample picture.</p></div></footer>
+<p class="fine">Halfpress is not affiliated with Sony. Sony is a trademark of its owner. The screens show the real app with a simulated camera and a sample picture. The picture of the desk was made with AI from a photo of a real setup.</p></div></footer>
 <script>
 // Live numbers from GitHub. If they cannot be loaded, the row stays hidden and the download links keep working.
 (async function () {
