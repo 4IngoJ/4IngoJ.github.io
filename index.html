@@ -176,7 +176,7 @@ p,li,dd{text-wrap:pretty}
 @media (min-width:1024px){.br{display:inline}.hero .sub{max-width:880px}}
 .hero .sub,.hero .cta,.hero .proof,.icons li{animation:enter 1s var(--ease) both}
 .hero .sub{animation-delay:.12s}.hero .cta{animation-delay:.24s}.hero .proof{animation-delay:.3s}
-.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}
+.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}.icons li:nth-child(4){animation-delay:.64s}
 @keyframes enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .hero .proof{margin-top:16px;font-size:14px;line-height:20px;color:var(--muted)}
 
@@ -190,7 +190,7 @@ p,li,dd{text-wrap:pretty}
 .icons b{font-size:14px;line-height:20px;font-weight:600}
 @media (min-width:768px){.icons b{font-size:16px;line-height:24px}}
 .icons span{display:block;white-space:nowrap;font-size:14px;line-height:20px;color:var(--muted);margin-top:-12px}
-@media (max-width:1023px){.icons span{display:none}}
+@media (max-width:1279px){.icons span{display:none}}
 
 /* App tiles */
 .tiles{display:grid;gap:12px;padding:0 12px}
@@ -315,6 +315,8 @@ p,li,dd{text-wrap:pretty}
 @media (max-width:639px){.scene.tr{aspect-ratio:4/5}}
 /* light scene (ToneCue) */
 .scene.tc{aspect-ratio:2/1}
+#halfpress .head img{box-shadow:0 0 0 1px #313131}
+.scene.hp{display:block;width:100%;height:auto;aspect-ratio:16/9}
 @media (max-width:639px){.scene.tc{aspect-ratio:4/5}}
 .tc-pop{position:absolute;right:6%;top:40px;width:min(320px,72%);padding:16px;border-radius:16px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 24px 48px -16px rgba(0,0,0,.3)}
 .tc-top strong{font-size:16px;line-height:24px}
@@ -548,7 +550,7 @@ footer .fine{max-width:880px}
   <header class="hero">
     <div class="wrap">
       <h1 aria-label="Apps for high performing people."><span class="line" aria-hidden="true">Apps for h<span class="ihost"><span class="i-real">i</span><span class="i-less">ı</span><i class="pd-b"></i></span>gh</span><span class="line" aria-hidden="true">performing people<span class="pd" data-dot="hero"><span class="pd-t">.</span><i class="pd-b"></i></span></span></h1>
-      <p class="sub" data-i18n="hero.sub">Three Mac apps for days full of calls and writing. <b>Each fixes one snag, then gets out of your way.</b><br class="br"> Pay once. No account. Nothing watches you.</p>
+      <p class="sub" data-i18n="hero.sub">Four Mac apps for days full of calls and writing. <b>Each fixes one snag, then gets out of your way.</b><br class="br"> Pay once, Halfpress is free. No account. Nothing watches you.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#apps" data-dot-edge=".5" data-i18n="hero.cta">Pick an app</a>
       </div>
@@ -557,6 +559,7 @@ footer .fine{max-width:880px}
         <li><a href="#sideschedule"><img src="/sideschedule/assets/app-icon.png" alt="" width="128" height="128"><b>SideSchedule</b><span data-i18n="icon.ss">Your calendar, docked like the Dock</span></a></li>
         <li><a href="#talkremind"><img src="/talkremind/assets/app-icon.png" alt="" width="128" height="128"><b>TalkRemind</b><span data-i18n="icon.tr">A nudge to dictate, not type</span></a></li>
         <li><a href="#tonecue"><img src="/assets/v2/tonecue-icon.png" alt="" width="128" height="128"><b>ToneCue</b><span data-i18n="icon.tc">The right mic for the moment</span></a></li>
+        <li><a href="#halfpress"><img src="/halfpress/assets/icon-tile.png" alt="" width="128" height="128"><b>Halfpress</b><span data-i18n="icon.hp">Your Sony A6000 as a webcam</span></a></li>
       </ul>
     </div>
   </header>
@@ -678,11 +681,31 @@ footer .fine{max-width:880px}
         </div>
       </div>
     </article>
+    <article class="tile dark rise" id="halfpress" aria-labelledby="hp-h">
+      <div class="head">
+        <img src="/halfpress/assets/icon-tile.png" alt="" width="64" height="64" data-dot-edge=".5">
+        <h2 id="hp-h">Halfpress</h2>
+        <h3 class="hook" data-i18n="hp.hook">The good camera was in the drawer<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+        <p class="what" data-i18n="hp.what">Halfpress turns a Sony A6000 into your webcam. You see the live picture over HDMI and set shutter, aperture and ISO from your Mac, also in the middle of a call.</p>
+        <div class="actions">
+          <a class="btn btn-primary" data-goatcounter-click="halfpress-home" href="/halfpress/" data-i18n="hp.dl">Get it for free</a>
+          <a class="more" href="https://github.com/4IngoJ/a6000-hdmi-liveview"><span data-i18n="hp.src">Source on GitHub</span> <svg viewBox="0 0 256 256" aria-hidden="true"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></a>
+        </div>
+        <p class="price" data-i18n="hp.price">Free and open source. macOS 15 or later, Apple silicon. Needs an HDMI capture card.</p>
+        <ul class="facts">
+          <li data-i18n="hp.f1">Photos land on your Mac in full size, with an editor for them.</li>
+          <li data-i18n="hp.f2">A teleprompter scrolls your script at the speed you talk.</li>
+          <li data-i18n="hp.f3">Reads HDMI and USB at the same time, so the picture stays on.</li>
+        </ul>
+      </div>
+      <h3 class="sc-cap" data-i18n="hp.cap">Turn the dial from your chair<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+      <img class="scene hp" data-dot-edge=".82" src="/halfpress/assets/dial.webp" srcset="/halfpress/assets/dial-960.webp 960w, /halfpress/assets/dial.webp 1920w" sizes="(max-width:808px) 92vw, 760px" width="1920" height="1080" loading="lazy" data-i18n-alt="hp.scene" alt="Halfpress: the live picture of the camera with the aperture dial below it.">
+    </article>
   </div>
 
 
   <section aria-labelledby="compare-h">
-    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">Three apps, side by side<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">What each one does, where it lives and what it costs.</p></div>
+    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">The three paid apps, side by side<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">What each one does, where it lives and what it costs.</p></div>
     <div class="compare rise" data-dot-edge=".82">
       <table>
         <thead><tr><td></td>
@@ -704,7 +727,7 @@ footer .fine{max-width:880px}
   </section>
 
   <div aria-labelledby="promise-h">
-    <div class="sec-head wrap"><h2 id="promise-h" data-i18n="pr.h">What every app comes with<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
+    <div class="sec-head wrap"><h2 id="promise-h" data-i18n="pr.h">What every paid app comes with<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
     <div class="promises" data-dot-edge=".25">
       <div class="promise rise">
         <p class="label" data-i18n="pr.l1">Price</p>
@@ -784,10 +807,10 @@ footer .fine{max-width:880px}
     <div class="wrap narrow">
       <div class="sec-head"><h2 id="faq-h" data-i18n="faq.h">Questions, answered<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
       <div class="faq" data-dot-edge=".03">
-        <details class="faq-item"><summary data-i18n="faq.q1">Is this a subscription?</summary><p data-i18n="faq.a1">No. You pay once per app: €12.99 for SideSchedule, €9.99 each for TalkRemind and ToneCue.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q1">Is this a subscription?</summary><p data-i18n="faq.a1">No. You pay once per app: €12.99 for SideSchedule, €9.99 each for TalkRemind and ToneCue. Halfpress is free.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q2">How does the trial work?</summary><p data-i18n="faq.a2">Every app runs for 14 days with every feature switched on. No account and no card.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q3">On how many Macs can I use a license?</summary><p data-i18n="faq.a3">On up to three Macs, with every app.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q4">Which macOS do I need?</summary><p data-i18n="faq.a4">macOS 13 or later for SideSchedule and ToneCue, macOS 14 or later for TalkRemind.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q4">Which macOS do I need?</summary><p data-i18n="faq.a4">macOS 13 or later for SideSchedule and ToneCue, macOS 14 or later for TalkRemind, macOS 15 or later and Apple silicon for Halfpress.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q5">What leaves my Mac?</summary><p data-i18n="faq.a5">A license check and an update check. A diagnostic report only if you choose to send one. No analytics, no tracking, no telemetry.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q6">Can I get a refund?</summary><p data-i18n="faq.a6">There is no refund promise, because the 14 day trial has every feature switched on. Use it properly before you buy.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q7">I lost my license key.</summary><p data-i18n="faq.a7">It is in your receipt email. If that is gone too, write to hello@didact.digital from the address you bought with.</p></details>

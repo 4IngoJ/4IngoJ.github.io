@@ -70,7 +70,7 @@
       "name": "¿Es una suscripción?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Pagas una vez por app: 12,99 € por SideSchedule, 9,99 € cada una por TalkRemind y ToneCue."
+        "text": "No. Pagas una vez por app: 12,99 € por SideSchedule, 9,99 € cada una por TalkRemind y ToneCue. Halfpress es gratis."
       }
     },
     {
@@ -94,7 +94,7 @@
       "name": "¿Qué macOS necesito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "macOS 13 o posterior para SideSchedule y ToneCue, macOS 14 o posterior para TalkRemind."
+        "text": "macOS 13 o posterior para SideSchedule y ToneCue, macOS 14 o posterior para TalkRemind, macOS 15 o posterior y un chip de Apple para Halfpress."
       }
     },
     {
@@ -264,7 +264,7 @@ p,li,dd{text-wrap:pretty}
 @media (min-width:1024px){.br{display:inline}.hero .sub{max-width:880px}}
 .hero .sub,.hero .cta,.hero .proof,.icons li{animation:enter 1s var(--ease) both}
 .hero .sub{animation-delay:.12s}.hero .cta{animation-delay:.24s}.hero .proof{animation-delay:.3s}
-.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}
+.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}.icons li:nth-child(4){animation-delay:.64s}
 @keyframes enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .hero .proof{margin-top:16px;font-size:14px;line-height:20px;color:var(--muted)}
 
@@ -278,7 +278,7 @@ p,li,dd{text-wrap:pretty}
 .icons b{font-size:14px;line-height:20px;font-weight:600}
 @media (min-width:768px){.icons b{font-size:16px;line-height:24px}}
 .icons span{display:block;white-space:nowrap;font-size:14px;line-height:20px;color:var(--muted);margin-top:-12px}
-@media (max-width:1023px){.icons span{display:none}}
+@media (max-width:1279px){.icons span{display:none}}
 
 /* App tiles */
 .tiles{display:grid;gap:12px;padding:0 12px}
@@ -403,6 +403,8 @@ p,li,dd{text-wrap:pretty}
 @media (max-width:639px){.scene.tr{aspect-ratio:4/5}}
 /* light scene (ToneCue) */
 .scene.tc{aspect-ratio:2/1}
+#halfpress .head img{box-shadow:0 0 0 1px #313131}
+.scene.hp{display:block;width:100%;height:auto;aspect-ratio:16/9}
 @media (max-width:639px){.scene.tc{aspect-ratio:4/5}}
 .tc-pop{position:absolute;right:6%;top:40px;width:min(320px,72%);padding:16px;border-radius:16px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 24px 48px -16px rgba(0,0,0,.3)}
 .tc-top strong{font-size:16px;line-height:24px}
@@ -637,7 +639,7 @@ footer .fine{max-width:880px}
   <header class="hero">
     <div class="wrap">
       <h1 aria-label="Apps for high performing people."><span class="line" aria-hidden="true">Apps for h<span class="ihost"><span class="i-real">i</span><span class="i-less">ı</span><i class="pd-b"></i></span>gh</span><span class="line" aria-hidden="true">performing people<span class="pd" data-dot="hero"><span class="pd-t">.</span><i class="pd-b"></i></span></span></h1>
-      <p class="sub" data-i18n="hero.sub">Tres apps para Mac para días llenos de llamadas y escritura. <b>Cada una arregla una molestia y luego se aparta.</b><br class="br"> Pagas una vez. Sin cuenta. Nada te vigila.</p>
+      <p class="sub" data-i18n="hero.sub">Cuatro apps para Mac para días llenos de llamadas y escritura. <b>Cada una arregla una molestia y luego se aparta.</b><br class="br"> Pagas una vez, Halfpress es gratis. Sin cuenta. Nada te vigila.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#apps" data-dot-edge=".5" data-i18n="hero.cta">Elige una app</a>
       </div>
@@ -646,6 +648,7 @@ footer .fine{max-width:880px}
         <li><a href="#sideschedule"><img src="/sideschedule/assets/app-icon.png" alt="" width="128" height="128"><b>SideSchedule</b><span data-i18n="icon.ss">Tu calendario, anclado como el Dock</span></a></li>
         <li><a href="#talkremind"><img src="/talkremind/assets/app-icon.png" alt="" width="128" height="128"><b>TalkRemind</b><span data-i18n="icon.tr">Un aviso para dictar en vez de teclear</span></a></li>
         <li><a href="#tonecue"><img src="/assets/v2/tonecue-icon.png" alt="" width="128" height="128"><b>ToneCue</b><span data-i18n="icon.tc">El micro adecuado para cada momento</span></a></li>
+        <li><a href="#halfpress"><img src="/halfpress/assets/icon-tile.png" alt="" width="128" height="128"><b>Halfpress</b><span data-i18n="icon.hp">Tu Sony A6000 como webcam</span></a></li>
       </ul>
     </div>
   </header>
@@ -767,11 +770,31 @@ footer .fine{max-width:880px}
         </div>
       </div>
     </article>
+    <article class="tile dark rise" id="halfpress" aria-labelledby="hp-h">
+      <div class="head">
+        <img src="/halfpress/assets/icon-tile.png" alt="" width="64" height="64" data-dot-edge=".5">
+        <h2 id="hp-h">Halfpress</h2>
+        <h3 class="hook" data-i18n="hp.hook">La cámara buena estaba en el cajón<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+        <p class="what" data-i18n="hp.what">Halfpress convierte una Sony A6000 en tu webcam. Ves la imagen en directo por HDMI y ajustas velocidad, diafragma e ISO desde el Mac, incluso en plena llamada.</p>
+        <div class="actions">
+          <a class="btn btn-primary" data-goatcounter-click="halfpress-home" href="/halfpress/" data-i18n="hp.dl">Consíguela gratis</a>
+          <a class="more" href="https://github.com/4IngoJ/a6000-hdmi-liveview"><span data-i18n="hp.src">Código en GitHub</span> <svg viewBox="0 0 256 256" aria-hidden="true"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></a>
+        </div>
+        <p class="price" data-i18n="hp.price">Gratis y de código abierto. macOS 15 o posterior, chip de Apple. Necesitas una capturadora HDMI.</p>
+        <ul class="facts">
+          <li data-i18n="hp.f1">Las fotos llegan al Mac a tamaño completo, con un editor.</li>
+          <li data-i18n="hp.f2">Un teleprompter mueve tu texto al ritmo al que hablas.</li>
+          <li data-i18n="hp.f3">Usa HDMI y USB a la vez, la imagen sigue en pantalla.</li>
+        </ul>
+      </div>
+      <h3 class="sc-cap" data-i18n="hp.cap">Gira el dial desde la silla<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+      <img class="scene hp" data-dot-edge=".82" src="/halfpress/assets/dial.webp" srcset="/halfpress/assets/dial-960.webp, /halfpress/assets/dial.webp" sizes="(max-width:808px) 92vw, 760px" width="1920" height="1080" loading="lazy" data-i18n-alt="hp.scene" alt="Halfpress: la imagen en directo de la cámara, con el dial de diafragma debajo.">
+    </article>
   </div>
 
 
   <section aria-labelledby="compare-h">
-    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">Tres apps, una al lado de otra<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">Qué hace cada una, dónde vive y cuánto cuesta.</p></div>
+    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">Las tres apps de pago, una al lado de otra<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">Qué hace cada una, dónde vive y cuánto cuesta.</p></div>
     <div class="compare rise" data-dot-edge=".82">
       <table>
         <thead><tr><td></td>
@@ -793,7 +816,7 @@ footer .fine{max-width:880px}
   </section>
 
   <div aria-labelledby="promise-h">
-    <div class="sec-head wrap"><h2 id="promise-h" data-i18n="pr.h">Lo que trae cada app<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
+    <div class="sec-head wrap"><h2 id="promise-h" data-i18n="pr.h">Lo que trae cada app de pago<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
     <div class="promises" data-dot-edge=".25">
       <div class="promise rise">
         <p class="label" data-i18n="pr.l1">Precio</p>
@@ -873,10 +896,10 @@ footer .fine{max-width:880px}
     <div class="wrap narrow">
       <div class="sec-head"><h2 id="faq-h" data-i18n="faq.h">Preguntas y respuestas<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
       <div class="faq" data-dot-edge=".03">
-        <details class="faq-item"><summary data-i18n="faq.q1">¿Es una suscripción?</summary><p data-i18n="faq.a1">No. Pagas una vez por app: 12,99 € por SideSchedule, 9,99 € cada una por TalkRemind y ToneCue.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q1">¿Es una suscripción?</summary><p data-i18n="faq.a1">No. Pagas una vez por app: 12,99 € por SideSchedule, 9,99 € cada una por TalkRemind y ToneCue. Halfpress es gratis.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q2">¿Cómo funciona la prueba?</summary><p data-i18n="faq.a2">Cada app funciona 14 días con todas sus funciones. Sin cuenta y sin tarjeta.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q3">¿En cuántos Macs puedo usar una licencia?</summary><p data-i18n="faq.a3">En hasta tres Macs, con cada app.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q4">¿Qué macOS necesito?</summary><p data-i18n="faq.a4">macOS 13 o posterior para SideSchedule y ToneCue, macOS 14 o posterior para TalkRemind.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q4">¿Qué macOS necesito?</summary><p data-i18n="faq.a4">macOS 13 o posterior para SideSchedule y ToneCue, macOS 14 o posterior para TalkRemind, macOS 15 o posterior y un chip de Apple para Halfpress.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q5">¿Qué sale de mi Mac?</summary><p data-i18n="faq.a5">Una comprobación de licencia y otra de actualizaciones. Un informe de diagnóstico solo si decides enviarlo. Sin analíticas, sin seguimiento, sin telemetría.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q6">¿Puedo pedir un reembolso?</summary><p data-i18n="faq.a6">No prometo reembolsos, porque la prueba de 14 días tiene todas las funciones activadas. Pruébala a fondo antes de comprar.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q7">He perdido mi clave de licencia.</summary><p data-i18n="faq.a7">Está en el correo del recibo. Si también lo has perdido, escribe a hello@didact.digital desde la dirección con la que compraste.</p></details>
