@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SideSchedule, TalkRemind &amp; ToneCue: Mac-Apps von didact.digital</title>
-<meta name="description" content="Drei native Mac-Apps: SideSchedule, eine Kalender-Sidebar; TalkRemind, ein Diktier-Hinweis; ToneCue, Audio-Szenen. Einmal zahlen, kein Konto, kein Tracking.">
+<meta name="description" content="Vier native Mac-Apps: Kalender-Sidebar, Diktier-Hinweis, Audio-Szenen und ein Tipptrainer, der aus deinen Fehlern lernt. Einmal zahlen, kein Konto, kein Tracking.">
 <link rel="canonical" href="https://didact.digital/de/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://didact.digital/">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://didact.digital/de/">
 <meta property="og:title" content="SideSchedule, TalkRemind &amp; ToneCue: Mac-Apps von didact.digital">
-<meta property="og:description" content="Drei native Mac-Apps: SideSchedule, eine Kalender-Sidebar; TalkRemind, ein Diktier-Hinweis; ToneCue, Audio-Szenen. Einmal zahlen, kein Konto, kein Tracking.">
+<meta property="og:description" content="Vier native Mac-Apps: Kalender-Sidebar, Diktier-Hinweis, Audio-Szenen und ein Tipptrainer, der aus deinen Fehlern lernt. Einmal zahlen, kein Konto, kein Tracking.">
 <meta property="og:image" content="https://didact.digital/assets/v2/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -70,7 +70,7 @@
       "name": "Ist das ein Abo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Du zahlst einmal pro App: 12,99 € für SideSchedule, je 9,99 € für TalkRemind und ToneCue. Halfpress ist gratis."
+        "text": "Nein. Du zahlst einmal pro App: 12,99 € für SideSchedule, je 9,99 € für TalkRemind und ToneCue, 6,99 € für Typhoon Typing. Halfpress ist gratis."
       }
     },
     {
@@ -78,7 +78,7 @@
       "name": "Wie funktioniert die Testphase?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jede App läuft 14 Tage mit allen Funktionen. Ohne Konto und ohne Kreditkarte."
+        "text": "Jede App läuft 14 Tage mit allen Funktionen, Typhoon Typing 7 Tage. Ohne Konto und ohne Kreditkarte."
       }
     },
     {
@@ -94,7 +94,7 @@
       "name": "Welches macOS brauche ich?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ab macOS 13 für SideSchedule und ToneCue, ab macOS 14 für TalkRemind, ab macOS 15 mit Apple-Chip für Halfpress."
+        "text": "Ab macOS 13 für SideSchedule und ToneCue, ab macOS 14 für TalkRemind, ab macOS 15 mit Apple-Chip für Halfpress, ab macOS 26 für Typhoon Typing."
       }
     },
     {
@@ -102,7 +102,7 @@
       "name": "Was verlässt meinen Mac?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Eine Lizenzprüfung und eine Update-Prüfung. Ein Diagnosebericht nur, wenn du ihn senden willst. Keine Analytics, kein Tracking, keine Telemetrie."
+        "text": "Eine Lizenzprüfung und eine Update-Prüfung. Ein Diagnosebericht nur, wenn du ihn senden willst. Keine Analytics, kein Tracking, keine Telemetrie. Was Typhoon Typing aufzeichnet, bleibt auf deinem Mac."
       }
     },
     {
@@ -110,7 +110,7 @@
       "name": "Bekomme ich mein Geld zurück?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ein Rückgaberecht verspreche ich nicht, weil die 14-tägige Testphase alle Funktionen freischaltet. Probier die App gründlich aus, bevor du kaufst."
+        "text": "Ein Rückgaberecht verspreche ich nicht, weil die Testphase alle Funktionen freischaltet. Probier die App gründlich aus, bevor du kaufst."
       }
     },
     {
@@ -264,20 +264,24 @@ p,li,dd{text-wrap:pretty}
 @media (min-width:1024px){.br{display:inline}.hero .sub{max-width:880px}}
 .hero .sub,.hero .cta,.hero .proof,.icons li{animation:enter 1s var(--ease) both}
 .hero .sub{animation-delay:.12s}.hero .cta{animation-delay:.24s}.hero .proof{animation-delay:.3s}
-.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}.icons li:nth-child(4){animation-delay:.64s}
+.icons li{animation-duration:1.2s}.icons li:nth-child(1){animation-delay:.4s}.icons li:nth-child(2){animation-delay:.48s}.icons li:nth-child(3){animation-delay:.56s}.icons li:nth-child(4){animation-delay:.64s}.icons li:nth-child(5){animation-delay:.72s}
 @keyframes enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .hero .proof{margin-top:16px;font-size:14px;line-height:20px;color:var(--muted)}
 
-/* The three icons, the product shot of a company that makes three apps */
-.icons{display:flex;justify-content:center;gap:24px;margin-top:80px;list-style:none}
-@media (min-width:768px){.icons{gap:64px}}
+/* One icon per app. Five share the row, so phones wrap and the labels get a fixed column. */
+.icons{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 8px;margin-top:80px;list-style:none}
+.icons li{width:104px}
+@media (max-width:374px){.icons li{width:88px}}
+@media (min-width:768px){.icons{gap:32px}}
+@media (min-width:1024px){.icons li{width:144px}}
+@media (min-width:1280px){.icons li{width:200px}}
 .icons a{display:flex;flex-direction:column;align-items:center;gap:16px;text-decoration:none;transition:transform .5s var(--ease)}
 .icons a:hover{transform:translateY(-8px)}
 .icons img{width:80px;height:80px;border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 24px 48px -16px rgba(0,0,0,.28)}
-@media (min-width:768px){.icons img{width:128px;height:128px;border-radius:28px}}
+@media (min-width:1024px){.icons img{width:128px;height:128px;border-radius:28px}}
 .icons b{font-size:14px;line-height:20px;font-weight:600}
 @media (min-width:768px){.icons b{font-size:16px;line-height:24px}}
-.icons span{display:block;white-space:nowrap;font-size:14px;line-height:20px;color:var(--muted);margin-top:-12px}
+.icons span{display:block;text-wrap:balance;font-size:14px;line-height:20px;color:var(--muted);margin-top:-12px}
 @media (max-width:1279px){.icons span{display:none}}
 
 /* App tiles */
@@ -322,12 +326,13 @@ p,li,dd{text-wrap:pretty}
 .compare td a{font-size:14px;line-height:20px}
 /* On narrow screens each row label sits above its three values, so nothing scrolls sideways */
 @media (max-width:767px){
-  .compare table{min-width:0;font-size:14px;line-height:20px}
-  .compare tr{display:grid;grid-template-columns:repeat(3,1fr)}
+  .compare table{min-width:0;font-size:12px;line-height:16px;hyphens:auto;overflow-wrap:anywhere}
+  .compare tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
   .compare thead td{display:none}
-  .compare th,.compare td{padding:12px 4px}
+  .compare th,.compare td{padding:12px 2px}
+  .compare td span,.compare td a{font-size:12px;line-height:16px}
   .compare thead img{width:48px;height:48px}
-  .compare thead b{font-size:14px;line-height:20px}
+  .compare thead b{font-size:12px;line-height:16px}
   .compare tbody th{grid-column:1/-1;text-align:center;padding:16px 0 0;border-bottom:0}
 }
 
@@ -405,6 +410,7 @@ p,li,dd{text-wrap:pretty}
 .scene.tc{aspect-ratio:2/1}
 #halfpress .head img{box-shadow:0 0 0 1px #313131}
 .scene.hp{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.scene.ty{display:block;width:100%;height:auto;aspect-ratio:1100/760;border-radius:12px}
 @media (max-width:639px){.scene.tc{aspect-ratio:4/5}}
 .tc-pop{position:absolute;right:6%;top:40px;width:min(320px,72%);padding:16px;border-radius:16px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 24px 48px -16px rgba(0,0,0,.3)}
 .tc-top strong{font-size:16px;line-height:24px}
@@ -639,16 +645,17 @@ footer .fine{max-width:880px}
   <header class="hero">
     <div class="wrap">
       <h1 aria-label="Apps for high performing people."><span class="line" aria-hidden="true">Apps for h<span class="ihost"><span class="i-real">i</span><span class="i-less">ı</span><i class="pd-b"></i></span>gh</span><span class="line" aria-hidden="true">performing people<span class="pd" data-dot="hero"><span class="pd-t">.</span><i class="pd-b"></i></span></span></h1>
-      <p class="sub" data-i18n="hero.sub">Vier Mac-Apps für Tage voller Calls und Schreibarbeit. <b>Jede löst ein Ärgernis und geht dir dann aus dem Weg.</b><br class="br"> Einmal zahlen, Halfpress ist gratis. Kein Konto. Nichts beobachtet dich.</p>
+      <p class="sub" data-i18n="hero.sub">Fünf Mac-Apps für Tage voller Calls und Schreibarbeit. <b>Jede löst ein Ärgernis und geht dir dann aus dem Weg.</b><br class="br"> Einmal zahlen, Halfpress ist gratis. Kein Konto, kein Tracking.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#apps" data-dot-edge=".5" data-i18n="hero.cta">App auswählen</a>
       </div>
-      <p class="proof" data-i18n="hero.proof">14 Tage gratis, ohne Kreditkarte. Einführungsangebot: 50 % Rabatt für die ersten 100 Käufer.</p>
+      <p class="proof" data-i18n="hero.proof">7 oder 14 Tage gratis, ohne Kreditkarte. Einführungsangebot: 50 % Rabatt für die ersten 100 Käufer.</p>
       <ul class="icons">
         <li><a href="#sideschedule"><img src="/sideschedule/assets/app-icon.png" alt="" width="128" height="128"><b>SideSchedule</b><span data-i18n="icon.ss">Dein Kalender, angedockt wie das Dock</span></a></li>
         <li><a href="#talkremind"><img src="/talkremind/assets/app-icon.png" alt="" width="128" height="128"><b>TalkRemind</b><span data-i18n="icon.tr">Ein Stups zum Diktieren statt Tippen</span></a></li>
         <li><a href="#tonecue"><img src="/assets/v2/tonecue-icon.png" alt="" width="128" height="128"><b>ToneCue</b><span data-i18n="icon.tc">Das richtige Mikro für den Moment</span></a></li>
         <li><a href="#halfpress"><img src="/halfpress/assets/icon-tile.png" alt="" width="128" height="128"><b>Halfpress</b><span data-i18n="icon.hp">Deine Sony A6000 als Webcam</span></a></li>
+        <li><a href="#typhoon"><img src="/typhoon/assets/icon-tile.png" alt="" width="128" height="128"><b>Typhoon Typing</b><span data-i18n="icon.ty">Übungen aus deinen Tippfehlern</span></a></li>
       </ul>
     </div>
   </header>
@@ -790,26 +797,47 @@ footer .fine{max-width:880px}
       <h3 class="sc-cap" data-i18n="hp.cap">Am Rad drehen, ohne aufzustehen<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
       <img class="scene hp" data-dot-edge=".82" src="/halfpress/assets/dial.webp" srcset="/halfpress/assets/dial-960.webp, /halfpress/assets/dial.webp" sizes="(max-width:808px) 92vw, 760px" width="1920" height="1080" loading="lazy" data-i18n-alt="hp.scene" alt="Halfpress: das Livebild der Kamera, darunter das Einstellrad für die Blende.">
     </article>
+    <article class="tile rise" id="typhoon" aria-labelledby="ty-h">
+      <div class="head">
+        <img src="/typhoon/assets/icon-tile.png" alt="" width="64" height="64" data-dot-edge=".5">
+        <h2 id="ty-h">Typhoon Typing</h2>
+        <h3 class="hook" data-i18n="ty.hook">Du weißt, wo das C liegt. In „Entscheidung“ kommt es trotzdem zu spät<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+        <p class="what" data-i18n="ty.what">Typhoon Typing lernt aus deinem täglichen Tippen, welche Buchstabenfolgen, Wörter und Wortfolgen dich Zeit kosten, und schreibt Sätze, mit denen du sie übst. Was du tippst, bleibt auf deinem Mac.</p>
+        <div class="actions">
+          <a class="btn btn-primary" data-goatcounter-click="dl-typhoon-home" href="https://github.com/4IngoJ/typhoon-typing/releases/latest/download/Typhoon-Typing.dmg" data-i18n="dl">Testversion laden</a>
+          <a class="more" href="/typhoon/de/"><span data-i18n="more">Mehr erfahren</span> <svg viewBox="0 0 256 256" aria-hidden="true"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></a>
+        </div>
+        <p class="price" data-i18n="ty.price">7 Tage gratis, danach 6,99 € einmalig. Ab macOS 26.</p>
+        <ul class="facts">
+          <li data-i18n="ty.f1">Sortiert nach den Sekunden, die dich jede Kombination kostet.</li>
+          <li data-i18n="ty.f2">Passwortfelder werden nie aufgezeichnet, und du kannst jede App ausnehmen.</li>
+          <li data-i18n="ty.f3">Aufzeichnungen sind verschlüsselt. Einzelne Anschläge werden nach 7 Tagen gelöscht.</li>
+        </ul>
+      </div>
+      <h3 class="sc-cap" data-i18n="ty.cap">Die teuerste Kombination steht oben<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+      <div data-i18n="ty.scene"><img class="scene ty" data-dot-edge=".18" src="/typhoon/assets/patterns-de.webp" width="1100" height="760" loading="lazy" alt="Typhoon Typing: eine Liste von Silben mit Anzahl, Fehlerquote und verlorener Zeit, in jeder Zeile ein Knopf zum Üben."></div>
+    </article>
   </div>
 
 
   <section aria-labelledby="compare-h">
-    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">Die drei Kauf-Apps im Vergleich<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">Was jede kann, wo sie wohnt und was sie kostet.</p></div>
+    <div class="sec-head wrap"><h2 id="compare-h" data-i18n="cmp.h">Die vier Kauf-Apps im Vergleich<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2><p data-i18n="cmp.p">Was jede kann, wo sie wohnt und was sie kostet.</p></div>
     <div class="compare rise" data-dot-edge=".82">
       <table>
         <thead><tr><td></td>
           <th scope="col"><img src="/sideschedule/assets/app-icon.png" alt="" width="56" height="56"><b>SideSchedule</b></th>
           <th scope="col"><img src="/talkremind/assets/app-icon.png" alt="" width="56" height="56"><b>TalkRemind</b></th>
           <th scope="col"><img src="/assets/v2/tonecue-icon.png" alt="" width="56" height="56"><b>ToneCue</b></th>
+          <th scope="col"><img src="/typhoon/assets/icon-tile.png" alt="" width="56" height="56"><b>Typhoon Typing</b></th>
         </tr></thead>
         <tbody>
-          <tr><th scope="row" data-i18n="cmp.does">Macht</th><td data-i18n="cmp.ss.does">Hält deinen Kalender im Blick</td><td data-i18n="cmp.tr.does">Stupst dich zum Diktieren</td><td data-i18n="cmp.tc.does">Wählt das richtige Mikro und die Lautsprecher</td></tr>
-          <tr><th scope="row" data-i18n="cmp.lives">Wohnt in</th><td data-i18n="cmp.ss.lives">Einer Leiste am Bildschirmrand</td><td data-i18n="cmp.menubar">Der Menüleiste</td><td data-i18n="cmp.menubar">Der Menüleiste</td></tr>
-          <tr><th scope="row" data-i18n="cmp.price">Preis</th><td><strong data-i18n="cmp.p1299">12,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td><td><strong data-i18n="cmp.p999">9,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td><td><strong data-i18n="cmp.p999">9,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td></tr>
-          <tr><th scope="row" data-i18n="cmp.macs">Macs pro Lizenz</th><td>3</td><td>3</td><td>3</td></tr>
-          <tr><th scope="row" data-i18n="cmp.needs">Braucht</th><td data-i18n="cmp.mac13">Ab macOS 13</td><td data-i18n="cmp.mac14">Ab macOS 14</td><td data-i18n="cmp.mac13">Ab macOS 13</td></tr>
-          <tr><th scope="row">Homebrew</th><td data-i18n="yes">Ja</td><td data-i18n="no">Nein</td><td data-i18n="yes">Ja</td></tr>
-          <tr><th scope="row"><span class="sr" data-i18n="cmp.links">Links</span></th><td><a href="/sideschedule/de/" data-i18n="more">Mehr erfahren</a></td><td><a href="/talkremind/de/" data-i18n="more">Mehr erfahren</a></td><td><a href="/tonecue/de/" data-i18n="more">Mehr erfahren</a></td></tr>
+          <tr><th scope="row" data-i18n="cmp.does">Macht</th><td data-i18n="cmp.ss.does">Hält deinen Kalender im Blick</td><td data-i18n="cmp.tr.does">Stupst dich zum Diktieren</td><td data-i18n="cmp.tc.does">Wählt das richtige Mikro und die Lautsprecher</td><td data-i18n="cmp.ty.does">Trainiert die Folgen, bei denen du dich vertippst</td></tr>
+          <tr><th scope="row" data-i18n="cmp.lives">Wohnt in</th><td data-i18n="cmp.ss.lives">Einer Leiste am Bildschirmrand</td><td data-i18n="cmp.menubar">Der Menüleiste</td><td data-i18n="cmp.menubar">Der Menüleiste</td><td data-i18n="cmp.menubar">Der Menüleiste</td></tr>
+          <tr><th scope="row" data-i18n="cmp.price">Preis</th><td><strong data-i18n="cmp.p1299">12,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td><td><strong data-i18n="cmp.p999">9,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td><td><strong data-i18n="cmp.p999">9,99 € einmalig</strong><span data-i18n="cmp.after">nach 14 Gratistagen</span></td><td><strong data-i18n="cmp.p699">6,99 € einmalig</strong><span data-i18n="cmp.after7">nach 7 Gratistagen</span></td></tr>
+          <tr><th scope="row" data-i18n="cmp.macs">Macs pro Lizenz</th><td>3</td><td>3</td><td>3</td><td>3</td></tr>
+          <tr><th scope="row" data-i18n="cmp.needs">Braucht</th><td data-i18n="cmp.mac13">Ab macOS 13</td><td data-i18n="cmp.mac14">Ab macOS 14</td><td data-i18n="cmp.mac13">Ab macOS 13</td><td data-i18n="cmp.mac26">Ab macOS 26</td></tr>
+          <tr><th scope="row">Homebrew</th><td data-i18n="yes">Ja</td><td data-i18n="no">Nein</td><td data-i18n="yes">Ja</td><td data-i18n="no">Nein</td></tr>
+          <tr><th scope="row"><span class="sr" data-i18n="cmp.links">Links</span></th><td><a href="/sideschedule/de/" data-i18n="more">Mehr erfahren</a></td><td><a href="/talkremind/de/" data-i18n="more">Mehr erfahren</a></td><td><a href="/tonecue/de/" data-i18n="more">Mehr erfahren</a></td><td><a href="/typhoon/de/" data-i18n="more">Mehr erfahren</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -821,7 +849,7 @@ footer .fine{max-width:880px}
       <div class="promise rise">
         <p class="label" data-i18n="pr.l1">Preis</p>
         <h3 data-i18n="pr.h1">Du zahlst einmal<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
-        <p data-i18n="pr.p1">Kein Abo. Nach 14 Gratistagen gehört die Lizenz dir, für bis zu drei Macs.</p>
+        <p data-i18n="pr.p1">Kein Abo. Nach der Gratisphase gehört die Lizenz dir, für bis zu drei Macs.</p>
       </div>
       <div class="promise rise">
         <p class="label" data-i18n="pr.l2">Konto</p>
@@ -830,8 +858,8 @@ footer .fine{max-width:880px}
       </div>
       <div class="promise rise">
         <p class="label" data-i18n="pr.l3">Datenschutz</p>
-        <h3 data-i18n="pr.h3">Nichts beobachtet dich<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
-        <p data-i18n="pr.p3">Keine Analytics, keine Telemetrie in keiner App. Die einzigen Netzwerkzugriffe sind Lizenz- und Update-Prüfungen, dazu ein Diagnosebericht, wenn du ihn senden willst. Details in den Datenschutzhinweisen zu <a href="/sideschedule/de/privacy.html">SideSchedule</a>, <a href="/talkremind/de/privacy.html">TalkRemind</a> und <a href="/tonecue/de/privacy.html">ToneCue</a>.</p>
+        <h3 data-i18n="pr.h3">Kein Tracking<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h3>
+        <p data-i18n="pr.p3">Keine Analytics, keine Telemetrie in keiner App. Die einzigen Netzwerkzugriffe sind Lizenz- und Update-Prüfungen, dazu ein Diagnosebericht, wenn du ihn senden willst. Typhoon Typing zeichnet Anschläge auf, um deine Fehler zu finden, und diese Aufzeichnung bleibt auf deinem Mac. Details in den Datenschutzhinweisen zu <a href="/sideschedule/de/privacy.html">SideSchedule</a>, <a href="/talkremind/de/privacy.html">TalkRemind</a>, <a href="/tonecue/de/privacy.html">ToneCue</a> und <a href="/typhoon/de/privacy.html">Typhoon Typing</a>.</p>
       </div>
       <div class="promise rise">
         <p class="label" data-i18n="pr.l4">Installation</p>
@@ -896,12 +924,12 @@ footer .fine{max-width:880px}
     <div class="wrap narrow">
       <div class="sec-head"><h2 id="faq-h" data-i18n="faq.h">Fragen, beantwortet<span class="pd"><span class="pd-t">.</span><i class="pd-b"></i></span></h2></div>
       <div class="faq" data-dot-edge=".03">
-        <details class="faq-item"><summary data-i18n="faq.q1">Ist das ein Abo?</summary><p data-i18n="faq.a1">Nein. Du zahlst einmal pro App: 12,99 € für SideSchedule, je 9,99 € für TalkRemind und ToneCue. Halfpress ist gratis.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q2">Wie funktioniert die Testphase?</summary><p data-i18n="faq.a2">Jede App läuft 14 Tage mit allen Funktionen. Ohne Konto und ohne Kreditkarte.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q1">Ist das ein Abo?</summary><p data-i18n="faq.a1">Nein. Du zahlst einmal pro App: 12,99 € für SideSchedule, je 9,99 € für TalkRemind und ToneCue, 6,99 € für Typhoon Typing. Halfpress ist gratis.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q2">Wie funktioniert die Testphase?</summary><p data-i18n="faq.a2">Jede App läuft 14 Tage mit allen Funktionen, Typhoon Typing 7 Tage. Ohne Konto und ohne Kreditkarte.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q3">Auf wie vielen Macs kann ich eine Lizenz nutzen?</summary><p data-i18n="faq.a3">Auf bis zu drei Macs, bei jeder App.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q4">Welches macOS brauche ich?</summary><p data-i18n="faq.a4">Ab macOS 13 für SideSchedule und ToneCue, ab macOS 14 für TalkRemind, ab macOS 15 mit Apple-Chip für Halfpress.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q5">Was verlässt meinen Mac?</summary><p data-i18n="faq.a5">Eine Lizenzprüfung und eine Update-Prüfung. Ein Diagnosebericht nur, wenn du ihn senden willst. Keine Analytics, kein Tracking, keine Telemetrie.</p></details>
-        <details class="faq-item"><summary data-i18n="faq.q6">Bekomme ich mein Geld zurück?</summary><p data-i18n="faq.a6">Ein Rückgaberecht verspreche ich nicht, weil die 14-tägige Testphase alle Funktionen freischaltet. Probier die App gründlich aus, bevor du kaufst.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q4">Welches macOS brauche ich?</summary><p data-i18n="faq.a4">Ab macOS 13 für SideSchedule und ToneCue, ab macOS 14 für TalkRemind, ab macOS 15 mit Apple-Chip für Halfpress, ab macOS 26 für Typhoon Typing.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q5">Was verlässt meinen Mac?</summary><p data-i18n="faq.a5">Eine Lizenzprüfung und eine Update-Prüfung. Ein Diagnosebericht nur, wenn du ihn senden willst. Keine Analytics, kein Tracking, keine Telemetrie. Was Typhoon Typing aufzeichnet, bleibt auf deinem Mac.</p></details>
+        <details class="faq-item"><summary data-i18n="faq.q6">Bekomme ich mein Geld zurück?</summary><p data-i18n="faq.a6">Ein Rückgaberecht verspreche ich nicht, weil die Testphase alle Funktionen freischaltet. Probier die App gründlich aus, bevor du kaufst.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q7">Ich habe meinen Lizenzschlüssel verloren.</summary><p data-i18n="faq.a7">Er steht in deiner Kaufbestätigung per E-Mail. Ist die auch weg, schreib an hello@didact.digital von der Adresse, mit der du gekauft hast.</p></details>
         <details class="faq-item"><summary data-i18n="faq.q8">Wie kommen Updates?</summary><p data-i18n="faq.a8">In der App, über Sparkle. SideSchedule und ToneCue gibt es auch über Homebrew.</p></details>
       </div>
@@ -944,7 +972,8 @@ footer .fine{max-width:880px}
           <dt>SideSchedule</dt><dd data-i18n="pa.ss">Eine Mac-Kalender-Sidebar, die ihren Bildschirmstreifen hält, wie das Dock.</dd>
           <dt>TalkRemind</dt><dd data-i18n="pa.tr">Ein Menüleisten-Hinweis, der dich zum Diktieren statt Tippen bringt.</dd>
           <dt>ToneCue</dt><dd data-i18n="pa.tc">Eine Menüleisten-App, die Mikrofon und Lautsprecher nach Situation wählt.</dd>
-          <dt data-i18n="pa.selling">Verkauf</dt><dd data-i18n="pa.selling.v">Einmalkauf über Lemon Squeezy, 14 Gratistage, kein Mac App Store.</dd>
+          <dt>Typhoon Typing</dt><dd data-i18n="pa.ty">Ein Tipptrainer, der aus den Fehlern lernt, die du beim täglichen Tippen machst.</dd>
+          <dt data-i18n="pa.selling">Verkauf</dt><dd data-i18n="pa.selling.v">Einmalkauf über Lemon Squeezy, 7 oder 14 Gratistage, kein Mac App Store.</dd>
           <dt data-i18n="pa.logo">Logo</dt><dd data-i18n="pa.logo.v"><a href="/assets/didact-wordmark-ink.svg">Wortmarke als SVG</a>. Screenshots auf Anfrage.</dd>
         </dl>
       </div>
@@ -964,9 +993,11 @@ footer .fine{max-width:880px}
       <li><a href="/talkremind/de/">TalkRemind</a></li>
       <li><a href="/tonecue/de/">ToneCue</a></li>
       <li><a href="/halfpress/">Halfpress</a></li>
+      <li><a href="/typhoon/de/">Typhoon Typing</a></li>
       <li><a href="/sideschedule/de/privacy.html" data-i18n="ft.ssp">SideSchedule Datenschutz</a></li>
       <li><a href="/talkremind/de/privacy.html" data-i18n="ft.trp">TalkRemind Datenschutz</a></li>
       <li><a href="/tonecue/de/privacy.html" data-i18n="ft.tcp">ToneCue Datenschutz</a></li>
+      <li><a href="/typhoon/de/privacy.html" data-i18n="ft.typ">Typhoon Typing Datenschutz</a></li>
       <li><a href="/impressum.html" data-i18n="ft.legal">Impressum</a></li>
       <li><a href="/newsletter/abmelden.html" data-i18n="ft.unsub">Newsletter abbestellen</a></li>
     </ul>

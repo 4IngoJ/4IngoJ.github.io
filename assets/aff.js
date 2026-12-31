@@ -43,7 +43,7 @@
     try { localStorage.removeItem(STORE); } catch (e) {}
   }
   function privacyHref() {
-    var app = (location.pathname.match(/^\/(sideschedule|talkremind|tonecue)\//) || [])[1];
+    var app = (location.pathname.match(/^\/(sideschedule|talkremind|tonecue|typhoon)\//) || [])[1];
     return app ? '/' + app + '/' + (LANG === 'en' ? '' : LANG + '/') + 'privacy.html' : null;
   }
 

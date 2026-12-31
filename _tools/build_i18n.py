@@ -166,6 +166,8 @@ def rewrite_urls(t):
 def localize_links(t, lang):
     """Point links to other translated pages at the same language."""
     for src, dst in cfg.get("localize", {}).items():
+        if isinstance(dst, dict):  # page exists only in these languages
+            dst = dst.get(lang, src)
         t = t.replace(f'href="{src}"', f'href="{dst.format(lang=lang)}"')
     return t
 

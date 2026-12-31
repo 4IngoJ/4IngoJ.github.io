@@ -17,6 +17,7 @@
     "/sideschedule/": "/sideschedule/{lang}/",
     "/talkremind/": "/talkremind/{lang}/",
     "/sideschedule/#faq": "/sideschedule/{lang}/#faq",
-    "/tonecue/": "/tonecue/{lang}/"
+    "/tonecue/": "/tonecue/{lang}/",
+    "/typhoon/": {"de": "/typhoon/de/"}
   }
 }

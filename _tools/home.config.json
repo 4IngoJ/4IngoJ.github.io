@@ -10,7 +10,9 @@
     "/tonecue/": "/tonecue/{lang}/",
     "/sideschedule/privacy.html": "/sideschedule/{lang}/privacy.html",
     "/talkremind/privacy.html": "/talkremind/{lang}/privacy.html",
-    "/tonecue/privacy.html": "/tonecue/{lang}/privacy.html"
+    "/tonecue/privacy.html": "/tonecue/{lang}/privacy.html",
+    "/typhoon/": {"de": "/typhoon/de/"},
+    "/typhoon/privacy.html": {"de": "/typhoon/de/privacy.html"}
   },
   "pages": [
     {

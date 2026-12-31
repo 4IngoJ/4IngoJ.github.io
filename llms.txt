@@ -1,12 +1,13 @@
 # didact.digital
 
-> didact.digital makes three native Mac apps for days full of calls and writing: SideSchedule, TalkRemind and ToneCue. Each is a one-time purchase through Lemon Squeezy with a 14-day free trial, no account and no tracking. One license covers up to three Macs. Made by didact.digital Software e.U. in Graz, Austria. Launch offer: 50% off for the first 100 buyers.
+> didact.digital makes four paid native Mac apps for days full of calls and writing: SideSchedule, TalkRemind, ToneCue and Typhoon Typing. Each is a one-time purchase through Lemon Squeezy with a free trial (14 days, Typhoon Typing 7), no account and no tracking. One license covers up to three Macs. Made by didact.digital Software e.U. in Graz, Austria. Launch offer: 50% off for the first 100 buyers.
 
 ## Apps
 
 - [SideSchedule](https://didact.digital/sideschedule/): a calendar sidebar that keeps its strip of screen like the Dock, so no window can cover it. Meeting notes become Markdown files, one click joins the call. €12.99 once, macOS 13 or later, also on Homebrew. Details: [llms.txt](https://didact.digital/sideschedule/llms.txt)
 - [TalkRemind](https://didact.digital/talkremind/): a menu bar app that notices a long stretch of typing and nudges you to the dictation app you already own (Wispr Flow, superwhisper, VoiceInk and 14 more). It never reads what you type. €9.99 once, macOS 14 or later.
 - [ToneCue](https://didact.digital/tonecue/): a menu bar app that picks your microphone and speakers by situation (a dock, a calendar meeting, an open app), says why it switched and lets you undo it. €9.99 once, macOS 13 or later, also on Homebrew.
+- [Typhoon Typing](https://didact.digital/typhoon/): a typing trainer that learns from everyday typing which letter combinations, words and phrases cost you time, and writes sentences to practise them with the language model built into macOS. Key presses are recorded only after you agree, encrypted, and stay on the Mac; password fields are never recorded. €6.99 once after 7 free days, macOS 26 or later.
 
 ## Free and open source
 
@@ -22,6 +23,7 @@
 - [SideSchedule DMG](https://github.com/4IngoJ/sideschedule/releases/latest/download/SideSchedule.dmg)
 - [TalkRemind DMG](https://github.com/4IngoJ/TalkRemind/releases/latest/download/TalkRemind.dmg)
 - [ToneCue DMG](https://github.com/4IngoJ/tonecue/releases/latest/download/ToneCue.dmg)
+- [Typhoon Typing DMG](https://github.com/4IngoJ/typhoon-typing/releases/latest/download/Typhoon-Typing.dmg)
 
 ## Contact
 
