@@ -1,6 +1,6 @@
 # didact.digital
 
-> didact.digital makes four paid native Mac apps for days full of calls and writing: SideSchedule, TalkRemind, ToneCue and Typhoon Typing. Each is a one-time purchase through Lemon Squeezy with a free trial (14 days, Typhoon Typing 7), no account and no tracking. One license covers up to three Macs. Made by didact.digital Software e.U. in Graz, Austria. Launch offer: 50% off for the first 100 buyers.
+> didact.digital makes four paid native Mac apps for days full of calls and writing: SideSchedule, TalkRemind, ToneCue and Typhoon Typing. Each is a one-time purchase with a free trial (14 days, Typhoon Typing 7), no account and no tracking. One license covers up to three Macs. Made by didact.digital Software e.U. in Graz, Austria. Launch offer: 50% off for the first 100 buyers.
 
 ## Apps
 

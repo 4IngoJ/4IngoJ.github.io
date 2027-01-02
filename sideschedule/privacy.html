@@ -110,14 +110,13 @@
   <ul>
     <li data-i18n="short.li1">Your calendar events and notes stay on your Mac. They are never uploaded anywhere.</li>
     <li data-i18n="short.li2">The app has no analytics, no tracking, no crash-reporting SDK, and no advertising.</li>
-    <li data-i18n="short.li3">The app’s only network calls: license validation (Lemon Squeezy) and update checks (Sparkle, via GitHub). Also, only if you choose to, the diagnostic report (see below).</li>
+    <li data-i18n="short.li3">The app’s only network calls: license validation and update checks (Sparkle, via GitHub). Also, only if you choose to, the diagnostic report (see below).</li>
     <li data-i18n="short.li4">This website counts visits with GoatCounter, without cookies, and loads no other third-party scripts. A partner’s ID from a partner link stays in your browser only if you agree — see “This website” below.</li>
   </ul>
 
   <h2 data-i18n="website.h2">This website</h2>
-  <p data-i18n="website.p1">We count visits with GoatCounter (see “Visit statistics” below); apart from that script, this site loads no third-party scripts. If you arrive through a partner's link (a URL containing <code>?aff=</code>), we add the partner's ID to the Buy links on that page, so Lemon Squeezy, our payment provider, can credit the partner if you buy. Reading the ID from the link stores nothing on your device. If you also agree in the notice, we keep the ID in your browser's local storage for 60 days, so the partner is credited for a later purchase too. When you start the app for the first time, it opens a welcome page on didact.digital once. If you had agreed, that page hands the ID to the app, which stores it in the macOS Keychain and adds it only to its Buy link. A click on a Buy link takes you to Lemon Squeezy, where their privacy policy applies. The legal basis for keeping the ID is your consent (Art. 6(1)(a) GDPR, § 165(3) TKG 2021). You can withdraw it at any time with the button below, which removes the stored ID from your browser. To have it removed from the app as well, write to <a href="mailto:hello@didact.digital">hello@didact.digital</a>. The app itself never loads a tracking script.</p>
+  <p data-i18n="website.p1">We count visits with GoatCounter (see “Visit statistics” below); apart from that script, this site loads no third-party scripts. If you arrive through a partner's link (a URL containing <code>?aff=</code>), we add the partner's ID to the Buy links on that page, so our payment provider can credit the partner if you buy. Reading the ID from the link stores nothing on your device. If you also agree in the notice, we keep the ID in your browser's local storage for 60 days, so the partner is credited for a later purchase too. When you start the app for the first time, it opens a welcome page on didact.digital once. If you had agreed, that page hands the ID to the app, which stores it in the macOS Keychain and adds it only to its Buy link. A click on a Buy link takes you to our payment provider's checkout, where their privacy policy applies. The legal basis for keeping the ID is your consent (Art. 6(1)(a) GDPR, § 165(3) TKG 2021). You can withdraw it at any time with the button below, which removes the stored ID from your browser. To have it removed from the app as well, write to <a href="mailto:hello@didact.digital">hello@didact.digital</a>. The app itself never loads a tracking script.</p>
   <p><button type="button" id="aff-withdraw" data-i18n="website.w">Withdraw consent for partner tracking</button> <span id="aff-withdraw-msg" role="status"></span></p>
-  <p data-i18n="website.p2">The script is loaded from Lemon Squeezy’s servers, so their privacy policy applies to that request. The app itself never loads it.</p>
   <p data-i18n="website.theme">This website remembers whether you chose light or dark mode, in an entry called <code>didact-theme</code> in your browser's local storage. It holds only that choice, stays on your device and is never sent to us. Because it only serves the switch you pressed, no consent is needed (§ 165(3) TKG 2021); clearing your browser data removes it. The animations on the home page use GSAP, which we host on this site ourselves, so no other server is contacted.</p>
 
   <h2 data-i18n="visits.h2">Visit statistics</h2>
@@ -129,7 +128,7 @@
   <p data-i18n="acc.p">If you enable “Keep Windows Off Sidebar”, SideSchedule uses the macOS Accessibility API to observe and reposition windows of the frontmost app so they don’t slide under the sidebar. This happens entirely on your Mac. No window titles, app names, or usage data are collected or transmitted.</p>
 
   <h2 data-i18n="lic.h2">License activation and validation</h2>
-  <p data-i18n="lic.p">When you enter a license key, SideSchedule contacts the Lemon Squeezy API (api.lemonsqueezy.com) over HTTPS to activate and periodically validate it. This request includes your license key and your Mac’s hostname (used as the activation label so you can recognise the device in your Lemon Squeezy customer portal). Your license key is stored in the macOS Keychain, not in plain-text preferences.</p>
+  <p data-i18n="lic.p">When you enter a license key, SideSchedule contacts our license service over HTTPS to activate and periodically validate it. This request includes your license key and your Mac’s hostname (used as the activation label so you can recognise the device in your customer portal). Your license key is stored in the macOS Keychain, not in plain-text preferences.</p>
 
   <h2 data-i18n="upd.h2">Updates</h2>
   <p data-i18n="upd.p">SideSchedule checks for updates via the Sparkle framework, which fetches an appcast file hosted on GitHub (github.com). GitHub may log your IP address as part of serving that file, subject to GitHub’s own privacy policy. Update downloads are signed and verified with an EdDSA signature before installation.</p>
@@ -154,7 +153,7 @@
   </ul>
 
   <h2 data-i18n="pay.h2">Payment</h2>
-  <p><span data-i18n="pay.p">Purchases are processed by Lemon Squeezy as merchant of record. Your payment details are handled entirely by Lemon Squeezy and never touch this app or our systems. Details:</span> <a href="https://www.lemonsqueezy.com/privacy" data-i18n="pay.link">Lemon Squeezy’s privacy policy</a></p>
+  <p data-i18n="pay.p">Purchases are processed by our merchant of record. Your payment details are handled entirely by our merchant of record and never touch this app or our systems.</p>
 
   <h2 data-i18n="contact.h2">Contact</h2>
   <p><span data-i18n="contact.p">Controller: didact.digital Software e.U., Unterer Breitenweg 9/3, 8042 Graz, Austria. Questions about privacy:</span> <a href="mailto:hello@didact.digital">hello@didact.digital</a></p>

@@ -16,7 +16,7 @@
 - Optional reminders before events (off by default): system notification, in-sidebar banner or both, several lead times, snooze, filters (only events with a meeting link, skip declined events, calendar selection).
 - Optional Focus around meetings (off by default): runs a shortcut from the Shortcuts app when a meeting starts and when it ends, for example one that switches a Focus on.
 - New onboarding that explains the permission prompts before macOS asks.
-- Local-first: no account, no analytics, no telemetry. Network calls are licence checks (Lemon Squeezy) and update checks (GitHub).
+- Local-first: no account, no analytics, no telemetry. Network calls are licence checks and update checks (GitHub).
 
 ## Limits
 
